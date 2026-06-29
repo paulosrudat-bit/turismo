@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo na Baixada Santista</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="turismo.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="barra-lateral">
+            <h2>Turismo Baixada Santista Web</h2>
+            <p>Veja os pontos turísticos da nossa região no mapa ao Web!</p>
+
+            <div id="geo-status" class="status info">
+                <p id="status-text">Procurando a sua localização...</p>
+                <button id="btn-recenter" class="btn hidden">Centralizar em Mim</button>
+            </div>
+
+            <div class="legenda">
+                <h3>Cidades Marcadas:</h3>
+                <ul>
+                    <li>Praia Grande</li>
+                    <li>São Vicente</li>
+                    <li>Santos</li>
+                    <li>Guarujá</li>
+                </ul>
+            </div>
+        </aside>
+
+
+        <main id="mapa"></main>
+    </div>
+
+    <!-- Scripts do Leaflet e o nosso código -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="turismo.js"></script>
+</body>
+</html>
